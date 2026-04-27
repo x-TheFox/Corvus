@@ -15,6 +15,6 @@ Whether you are chatting with Corvus on your phone via voice, or watching its su
 
 ### License & Acknowledgements
 
-Corvus is an independent open-source project released under the [MIT License](./LICENSE). 
+Corvus is an independent open-source project released under the [Apache License 2.0](./LICENSE). 
 
 Its core reasoning loop and memory architecture are built upon the exceptional foundation of the [Hermes Agent by Nous Research](https://github.com/NousResearch/hermes-agent). Out of respect for the original authors and to comply with open-source guidelines, the original Hermes copyright notice and MIT license are preserved in the [`third_party/HERMES_LICENSE`](./third_party/HERMES_LICENSE) file.
